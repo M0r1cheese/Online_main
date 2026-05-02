@@ -1,0 +1,5 @@
+judge,rejudge,distribution,sum_judge_total_per_subject,mean_judge_ratio_per_subject,sum_judge_to_T_per_subject,mean_challenge_ratio_per_subject,final_challenge_total_per_subject
+output_0.000001,LRCOMF_online,unknown,8190.0,0.0,0.0,0.0,675.0
+output_0.000005,LRCOMF_online,unknown,8190.0,0.0,0.0,0.0,675.0
+output_0.00001,LRCOMF_online,unknown,8190.0,0.0,0.0,0.0,675.0
+output_0.00005,LRCOMF_online,unknown,8190.0,0.0,0.0,0.0,675.0

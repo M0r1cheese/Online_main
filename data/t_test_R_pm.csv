@@ -1,0 +1,2 @@
+experiment_name,pretrain_acc_pm,online_acc_pm,mean_diff,p_value
+output_0.005,0.9249 ± 0.0037,0.5341 ± 0.0605,-0.39081645145259325,6.8e-13
